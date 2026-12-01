@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KARGI — Dikey Atış Yapan FPV Platformu</title>
+<meta name="description" content="Gövdeye sabitlenmiş dikey namlu ve yazılımsal nişan kaydırma ile çalışan yüksek hızlı FPV konsept platformu.">
+<meta name="theme-color" content="#0C1218">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230C1218'/%3E%3Cpath d='M16 6v20M10 16h12' stroke='%23C9AE7E' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600&family=Barlow:wght@300;400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="nav">
+  <div class="container nav__inner">
+    <a class="nav__mark" href="#top">KARGI</a>
+    <nav class="nav__links" aria-label="Bölümler">
+      <a href="#fikir">Fikir</a>
+      <a href="#cozum">Nasıl Çalışır</a>
+      <a href="#platform">Platform</a>
+      <a href="#kayit">Görev Kaydı</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ GİRİŞ ============ -->
+  <section class="hero panel" id="giris">
+    <div class="hero__grain" aria-hidden="true"></div>
+
+    <div class="container hero__inner">
+      <p class="eyebrow">Konsept Çalışması · 2026</p>
+
+      <h1>Dikey Atış Yapan<br>FPV Platformu</h1>
+
+      <p class="hero__text">
+        Gövdeye sabitlenmiş dikey namlu ve yazılımsal nişan kaydırma ile çalışan
+        yüksek hızlı konsept platform.
+      </p>
+
+      <div class="hero__actions">
+        <a class="btn btn--solid" href="#cozum">Nasıl Çalışıyor</a>
+        <a class="btn btn--ghost" href="#kayit">Görev Kaydını İncele</a>
+      </div>
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true"><span></span>Kaydır</div>
+  </section>
+
+  <!-- ============ 01 FİKİR ============ -->
+  <section class="section panel" id="fikir">
+    <div class="container">
+      <header class="sec-head">
+        <span class="idx">01</span>
+        <h2>Neden bu yaklaşım?</h2>
+      </header>
+
+      <div class="prose">
+        <p class="prose__lead">
+          Mevcut çözümlerin çoğu hedefe yönelmek için hareketli bir kule ve onu taşıyan
+          ağır bir gövde kullanıyor. KARGI bu zinciri tersine çeviriyor: nişanı
+          mekanikten alıp yazılıma veriyor.
+        </p>
+
+        <p>
+          Gövde küçük, yaklaşma hızlı. Platform hedefe yaklaşırken atış ekseni sabit
+          kalıyor; aradaki fark ekrandaki nişan işaretinin kaydırılmasıyla kapatılıyor.
+          Böylece kule, tahrik, dişli ve geri besleme halkası gibi bakım isteyen parçalar
+          denklemden çıkıyor.
+        </p>
+
+        <ul class="bullets">
+          <li><strong>Sabit atış ekseni.</strong> Hareketli kule ve yükseliş mekanizması yok.</li>
+          <li><strong>Daha az mekanik parça.</strong> Arıza yüzeyi ve bakım ihtiyacı azalıyor.</li>
+          <li><strong>Hızlı intikal.</strong> Hafif gövde, hedef bölgesine kısa sürede ulaşıyor.</li>
+        </ul>
+
+        <p class="prose__note">
+          Bu bir performans iddiası değil; mekanik basitleştirmenin ne kazandırdığını
+          ölçmeye yönelik bir konsept.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 02 NASIL ÇALIŞIYOR ============ -->
+  <section class="section section--alt panel" id="cozum">
+    <div class="container">
+      <header class="sec-head">
+        <span class="idx">02</span>
+        <h2>Nasıl Çalışıyor?</h2>
+      </header>
+
+      <div class="lead-group">
+        <p class="lead">
+          Mermi namludan çıkarken gövdenin yatay hızını taşır. Aşağı doğru hızlanırken
+          ileri gitmeye devam ettiği için hedefin tam üstüne değil, hareket yönünde
+          kaydırılmış bir noktaya düşer.
+        </p>
+        <p class="lead">
+          Yazılım her karede üç değeri okur: yer hızı, namlu ağzından hedefe olan dikey
+          mesafe ve hedefin hızı. Uçuş süresi bu mesafeden, kayma ise hızdan hesaplanır;
+          nişan işareti bu kaymaya göre güncellenir.
+        </p>
+        <p class="lead">
+          26 m irtifada, 140 m/s çıkış hızıyla uçuş süresi yaklaşık 0,18 saniyedir.
+          90 km/h ile giden bir gövde bu sürede yaklaşık 4,5 m ileri taşınır; 5 m/s yan
+          hızla giden bir hedef için kaymaya yaklaşık 0,9 m daha eklenir.
+        </p>
+      </div>
+
+      <div class="solve">
+        <div class="solve__view">
+          <svg id="shot" viewBox="0 0 760 420" role="img" aria-labelledby="shotTitle">
+            <title id="shotTitle">Dikey atış şeması: drone'un yatay hızı mermiyi sürükler, nişan noktası hedefin önüne kayar.</title>
+            <defs>
+              <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+                <path d="M50 0H0V50" fill="none" stroke="rgba(233,237,235,.045)" stroke-width="1"/>
+              </pattern>
+              <marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M0 0 L10 5 L0 10 z" fill="#C9AE7E"/>
+              </marker>
+            </defs>
+
+            <rect width="1000" height="560" fill="url(#grid)"/>
+            <line x1="0" y1="380" x2="760" y2="380" class="s-ground"/>
+            <line x1="0" y1="390" x2="760" y2="390" class="s-ground-soft"/>
+
+            <line id="nadirLine" x1="300" y1="200" x2="300" y2="380" class="s-nadir"/>
+            <text id="nadirLabel" x="312" y="372" class="s-label">namlu ekseni</text>
+
+            <path id="bulletPath" class="s-bullet" d="M300 200 L300 380"/>
+            <circle r="4" class="s-bullet-dot">
+              <animateMotion dur="1.6s" repeatCount="indefinite">
+                <mpath href="#bulletPath"/>
+              </animateMotion>
+            </circle>
+
+            <line id="leadLine" x1="300" y1="356" x2="380" y2="356" class="s-lead"/>
+            <line id="leadTickA" x1="300" y1="347" x2="300" y2="365" class="s-lead"/>
+            <line id="leadTickB" x1="380" y1="347" x2="380" y2="365" class="s-lead"/>
+            <text id="leadLabel" x="340" y="334" class="s-lead-label" text-anchor="middle">kayma</text>
+
+            <g id="targetGroup" class="s-target">
+              <path d="M-26 -22 h12 M-26 -22 v12 M26 -22 h-12 M26 -22 v12 M-26 22 h12 M-26 22 v-12 M26 22 h-12 M26 22 v-12"/>
+              <text x="0" y="44" text-anchor="middle">hedef</text>
+            </g>
+
+            <g id="impactGroup" class="s-impact">
+              <ellipse cx="0" cy="0" rx="20" ry="6"/>
+              <path d="M0 -12 v24 M-12 0 h24"/>
+            </g>
+
+            <g id="droneGroup" class="s-drone">
+              <g transform="scale(1.6)">
+                <line x1="-30" y1="-14" x2="30" y2="14" class="s-arm"/>
+                <line x1="-30" y1="14" x2="30" y2="-14" class="s-arm"/>
+                <ellipse cx="-38" cy="-20" rx="26" ry="5" class="s-rotor"/>
+                <ellipse cx="38" cy="-20" rx="26" ry="5" class="s-rotor"/>
+                <ellipse cx="-38" cy="20" rx="26" ry="5" class="s-rotor"/>
+                <ellipse cx="38" cy="20" rx="26" ry="5" class="s-rotor"/>
+                <rect x="-26" y="-12" width="52" height="24" rx="3" class="s-body"/>
+                <rect x="-6" y="10" width="12" height="34" rx="2" class="s-barrel"/>
+                <rect x="-4" y="44" width="8" height="1.6" class="s-muzzle"/>
+                <circle cx="0" cy="0" r="3" class="s-gimbal"/>
+              </g>
+            </g>
+
+            <g id="velArrow">
+              <line x1="330" y1="120" x2="460" y2="120" class="s-vel"/>
+              <text x="335" y="108" class="s-vel-label" id="velLabel">drone hızı</text>
+            </g>
+          </svg>
+        </div>
+
+        <aside class="solve__panel" aria-label="Nişan hesabı">
+          <p class="solve__title">Parametreler</p>
+
+          <div class="field">
+            <label for="fSpeed">Yaklaşma hızı <output id="oSpeed">90 km/h</output></label>
+            <input type="range" id="fSpeed" min="0" max="90" value="90" step="1">
+          </div>
+
+          <div class="field">
+            <label for="fAlt">İrtifa <output id="oAlt">26 m</output></label>
+            <input type="range" id="fAlt" min="10" max="50" value="26" step="1">
+          </div>
+
+          <div class="field">
+            <label for="fTarget">Hedef hızı <output id="oTarget">0 km/h</output></label>
+            <input type="range" id="fTarget" min="0" max="20" value="0" step="1">
+          </div>
+
+          <div class="out">
+            <div class="out__row"><span>Uçuş süresi</span><output id="oTime">0,19 s</output></div>
+            <div class="out__row"><span>İleri kayma</span><output id="oDrift">4,6 m</output></div>
+            <div class="out__row"><span>Toplam kaydırma</span><output id="oLead">4,6 m</output></div>
+          </div>
+
+          <p class="solve__formula">
+            t ≈ h / v₀ · kayma = v_gövde × t (+ hedef hızı × t). Hava direnci ihmal edilmiştir.
+          </p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 03 PLATFORM ============ -->
+  <section class="section panel" id="platform">
+    <div class="container">
+      <header class="sec-head">
+        <span class="idx">03</span>
+        <h2>Platform</h2>
+      </header>
+
+      <div class="platform">
+        <p>
+          KARGI, 1,6 kg sınıfı bir FPV gövdesi üzerine kurulu. Namlu gövdeye dikey
+          eksende sabitlenmiş durumda; nişan mekanik bir kuleyle değil, yazılımla
+          ayarlanıyor.
+        </p>
+        <p>
+          Atış ekseni kütle merkezinden geçtiği için atış gövdeyi yana savurmaz; tepki
+          dikey kalır. Bu tepkinin sönümlenmesi ve titreşim davranışı uçuş kontrolcüsü
+          ile yapısal tasarımın konusu.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 04 KAYIT ============ -->
+  <section class="section section--alt panel" id="kayit">
+    <div class="container">
+      <header class="sec-head">
+        <span class="idx">04</span>
+        <h2>Görev Kaydı</h2>
+      </header>
+
+      <p class="lead lead--tight">
+        Kayıt, Python ile kurulan 3B sahnede üretilmiş bir simülasyon çıktısıdır: sabit
+        hedefe yaklaşma, hareketli hedefte nişan kaydırması ve mermi yörüngesi.
+      </p>
+
+      <figure class="recorder">
+        <div class="recorder__bar">
+          <span class="rec-dot"></span>
+          <span>Simülasyon</span>
+          <span class="recorder__bar-right">3B · Python</span>
+        </div>
+
+        <div class="recorder__stage">
+          <video id="mission" src="fpv_dikey_atis_3b.mp4" poster="assets/media/hero-poster.jpg" muted loop playsinline preload="metadata"></video>
+
+          <button class="recorder__play" id="playBtn" aria-label="Görev kaydını oynat">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z" fill="currentColor"/></svg>
+          </button>
+        </div>
+
+        <figcaption>
+          Ekrandaki değerler simülasyon telemetrisidir.
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <nav class="rail" aria-label="Bölüm rayı">
+    <a href="#fikir" data-rail="fikir"><em>Fikir</em><span>01</span></a>
+    <a href="#cozum" data-rail="cozum"><em>Nasıl Çalışır</em><span>02</span></a>
+    <a href="#platform" data-rail="platform"><em>Platform</em><span>03</span></a>
+    <a href="#kayit" data-rail="kayit"><em>Görev Kaydı</em><span>04</span></a>
+  </nav>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <span class="footer__mark">KARGI</span>
+    <span class="footer__copy">© 2026 KARGI · Tüm görseller ve simülasyon verileri temsilîdir.</span>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
